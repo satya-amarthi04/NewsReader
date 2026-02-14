@@ -1,0 +1,74 @@
+.update-prompt {
+  position: fixed;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  max-width: 500px;
+  width: 90%;
+  z-index: 1000;
+  animation: slideDown 0.3s ease-out;
+}
+
+.update-content {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.update-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.update-text h4 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.update-text p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--gray-600);
+}
+
+.update-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.update-prompt .btn {
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .update-prompt {
+    width: calc(100% - 20px);
+    top: 70px;
+  }
+
+  .update-actions {
+    flex-direction: column;
+  }
+
+  .update-prompt .btn {
+    width: 100%;
+  }
+}

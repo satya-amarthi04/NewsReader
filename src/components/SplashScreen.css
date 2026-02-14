@@ -1,0 +1,167 @@
+.splash-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+}
+
+.splash-content {
+  text-align: center;
+  z-index: 10;
+}
+
+.splash-logo {
+  font-size: 80px;
+  margin-bottom: 20px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.splash-screen h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.splash-screen p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.splash-progress {
+  width: 200px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  margin: 0 auto 40px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: white;
+  border-radius: 2px;
+  animation: progress 2s ease-in-out infinite;
+}
+
+@keyframes progress {
+  0% {
+    width: 0%;
+  }
+  50% {
+    width: 100%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.splash-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 40px;
+  opacity: 0.9;
+  font-size: 13px;
+}
+
+.message {
+  animation: fadeInOut 0.8s ease-in-out forwards;
+}
+
+.message:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.message:nth-child(2) {
+  animation-delay: 0.8s;
+  opacity: 0;
+}
+
+.message:nth-child(3) {
+  animation-delay: 1.6s;
+  opacity: 0;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.splash-features {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 40px;
+  z-index: 5;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.8;
+  font-size: 12px;
+}
+
+.feature span {
+  font-size: 28px;
+}
+
+@media (max-width: 480px) {
+  .splash-logo {
+    font-size: 60px;
+    margin-bottom: 16px;
+  }
+
+  .splash-screen h1 {
+    font-size: 28px;
+  }
+
+  .splash-screen p {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .splash-progress {
+    width: 150px;
+    margin-bottom: 24px;
+  }
+
+  .splash-features {
+    gap: 20px;
+    bottom: 30px;
+  }
+
+  .feature {
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .feature span {
+    font-size: 24px;
+  }
+}
